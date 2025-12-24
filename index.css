@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 100%, rgba(237, 221, 83, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 550px;
+    width: 350px;
+    background-color: azure;
+    border-radius: 20px;
+    box-shadow: 1px 1px 10px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box img{
+    height: 180px;
+    width: 350px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.text{
+    width: 75%;
+    gap: 15px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.smallbox{
+    width: 80%;
+    height: 10%;
+    background-color: #83a7b4;
+    border-radius: 10px;
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+
+}
+.box1{
+    height: 40px;
+    width: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+}
+.box1 img{
+    height: 40px;
+    width: 50px;
+    
+
+}
+.box2{
+    height: 30px;
+    width: 150px;
+}
+.box2 h2{
+    font-size: 15px;
+}
+.box3 a{
+    padding: 20px;
+}
+#button{
+    width: 80%;
+    height: 10%;
+    background-color: rgb(22, 22, 42);
+    border-radius: 10px;
+    color: white;
+    box-shadow: 2px 29px 29px -1px rgba(94,120,179,0.53); ;
+}
